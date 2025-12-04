@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BRGRR Builder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Login Form -->
+  <form id="loginForm">
+    <input type="text" id="username" placeholder="Enter your name" required>
+    <button type="submit">Login</button>
+  </form>
+  <p id="welcomeMessage"></p>
+
+  <h1> BRGRR – Build Your Burger</h1>
+
+  <!-- Bun Selection -->
+  <form id="burger-form">
+    <label for="bun">Choose a Bun:</label>
+    <select id="bun" required>
+      <option value="">--Select Bun--</option>
+      <option value="plain">Plain</option>
+      <option value="sesame">Sesame</option>
+      <option value="gluten-free">Gluten-Free</option>
+    </select>
+    <button type="submit">Build My Burger</button>
+  </form>
+  <p id="form-feedback" class="feedback"></p>
+
+  <!-- Toppings -->
+  <div id="toppings"></div>
+
+  <!-- Burger List -->
+  <h2>Your Burger</h2>
+  <ul id="burger-list"></ul>
+
+  <!-- Price -->
+  <h3>Total Price: ₹<span id="price">0</span></h3>
+
+  <!-- Save Combo Button -->
+  <button id="save-btn">Save Combo</button>
+
+  <!-- Recommendations -->
+  <h2>Recommended for You</h2>
+  <div id="recommendations"></div>
+
+  <!-- Order History -->
+  <h2>Your Order History</h2>
+  <ul id="orderHistory"></ul>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+button {
+  margin: 5px;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+}
+
+button:hover {
+  background-color: #ddd;
+}
+
+.feedback {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+#burger-list, #orderHistory {
+  list-style-type: none;
+  padding: 0;
+}
+
+#price {
+  font-weight: bold;
+  font-size: 1.2em;
+}
+
+#recommendations button {
+  margin: 5px;
+  padding: 8px;
+  background-color: #e0e0e0;
+  border: 1px solid #999;
+  border-radius: 6px;
+}
+
+#loginForm, #burger-form {
+  margin-bottom: 20px;
+}
